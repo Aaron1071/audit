@@ -1,0 +1,87 @@
+# 📘 Simple Notes – Unit II & III
+
+## 1. Selecting Proper Standard
+
+When choosing a standard, consider:
+
+* **Depth & Breadth** – wide or narrow coverage.
+* **Flexibility** – applies to whole org or just a part.
+* **Reasoning** – explains *why* controls are needed.
+* **Prioritization** – focus on key risk areas.
+* **Industry Acceptance** – widely recognized standards are safer.
+
+---
+
+## 2. What are Controls?
+
+**Definition:** Safeguards to avoid, detect, or minimize security risks.
+
+### Goal-Based Controls:
+
+* **Preventive** – stop incidents before they occur.
+* **Detective** – find incidents after they happen.
+* **Corrective** – fix impact of incidents.
+* **Deterrent** – discourage attacks.
+* **Compensating** – alternate when primary not feasible.
+* **Common** – apply across multiple systems.
+
+### Implementation-Based Controls:
+
+* **Technical** – use technology (firewalls, encryption).
+* **Management** – policies, admin methods.
+* **Operational** – by people in daily operations.
+
+---
+
+## 3. What is CAAT?
+
+**Computer-Assisted Audit Techniques (CAAT):** Software to help auditors check data & controls.
+
+Examples:
+
+* **ACL, IDEA** – data analysis, sampling, integrity check.
+* **Excel, Access** – trends, reports, graphs.
+
+### Sampling in CAAT:
+
+* **Judgmental** – auditor’s choice.
+* **Statistical** – random, probability-based.
+
+---
+
+## 4. Compliance in 7 Domains (Maximizing CIA: Confidentiality, Integrity, Availability)
+
+### (i) **User Domain**
+
+* **Users:** Employees, contractors, guests.
+* **Controls:** RACI Matrix, AUP (IT, Internet, Email), HR security.
+
+### (ii) **Workstation Domain**
+
+* Devices: PC, Laptop, Printer, Mobile.
+* **Controls:** Access control, authentication, backup, patch mgmt, encryption.
+
+### (iii) **LAN Domain**
+
+* Devices: Switch, Router, Server.
+* **Controls:** Access control, malware defense, backup, monitoring, patch mgmt.
+
+### (iv) **LAN-WAN Domain**
+
+* Devices: Firewall, Proxy, IDS/IPS, DMZ, Honeypots.
+* **Controls:** Traffic monitoring, config mgmt, firewall rules, NAC, redundancy, VPN.
+
+### (v) **WAN Domain**
+
+* Devices: ISP, Circuits, MPLS.
+* **Controls:** WAN optimizer, VPN, SLAs, redundancy, encryption, backup.
+
+### (vi) **Remote Access Domain**
+
+* Devices: Remote users, VPN, Authentication servers.
+* **Controls:** Data encryption, HTTPS, VPN monitoring, Remote AUP, config mgmt.
+
+### (vii) **System/Application Domain**
+
+* Devices: Data center, Servers, DB, Apps.
+* **Controls:** Data isolation, redundancy, physical & environmental controls, DR sites, vulnerability mgmt, drive encryption.
